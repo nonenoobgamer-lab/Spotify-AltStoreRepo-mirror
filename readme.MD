@@ -21,6 +21,7 @@ You can find IPAs download links into [source.json](https://github.com/titouan33
 ### Supported sideloaders :
 **Use classic with :**
  - SideStore (recommended)
+ - [BeamIPA](https://beamipa.app) (macOS — [Add feed](beamipa://feed?url=https://raw.githubusercontent.com/titouan336/Spotify-AltStoreRepo-mirror/main/source.json))
  - AltStore Classic
  - LiveContainer
 
